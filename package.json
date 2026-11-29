@@ -1,0 +1,23 @@
+{
+  "name": "digitalchattz",
+  "version": "1.0.0",
+  "description": "Swahili Digital - Digital Services Platform",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/browndigital61-rgb/digitalchattz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/browndigital61-rgb/digitalchattz/issues"
+  },
+  "homepage": "https://github.com/browndigital61-rgb/digitalchattz#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
+}
